@@ -34,20 +34,19 @@
 
 **2. \*\*确保 JMeter 可执行\*\***
 
-   **已将 JMeter 安装路径加入系统环境变量：
+   **已将 JMeter 安装路径加入系统环境变量：**
    **set PATH=%PATH%;D:\\apache-jmeter-5.6.3\\bin**
 
 
 **3. \*\*运行脚本\*\***
 
-   **双击 `run\_jmeter\_auto.bat`，或在命令行执行：
-
+   **双击 `run\_jmeter\_auto.bat`，或在命令行执行：**
      **run\_jmeter\_auto.bat**
 	 
 
 **4. \*\*查看报告\*\***
 
-   **- 执行完成后，报告文件将生成在：
+   **- 执行完成后，报告文件将生成在：**
    **reports\\<测试文件名>\_report\\**
    ** 打开 `index.html` 即可查看测试报告。**
 
